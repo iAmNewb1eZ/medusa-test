@@ -7,7 +7,7 @@ services:
     environment:
       POSTGRES_DB: my-medusa-shop
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: 779089
+      POSTGRES_PASSWORD: pass
     ports:
       - "5433:5432"
     volumes:
@@ -40,7 +40,7 @@ services:
       - "5173:5173"
     environment:
       - NODE_ENV=development
-      - DATABASE_URL=postgres://postgres:779089@postgres:5432/my-medusa-shop
+      - DATABASE_URL=postgres://postgres:pass@postgres:5432/my-medusa-shop
       - REDIS_URL=redis://redis:6379
     env_file:
       - .env
